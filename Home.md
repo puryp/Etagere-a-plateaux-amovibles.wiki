@@ -10,6 +10,7 @@ Ici, photos ...
 6) de détails d'assemblage  
 
 
+
 Matériel nécessaire pour une étagère (toutes dimensions en mm)
 
 Note. Les dimensions données ici sont approximatives. Des précisions sont indiquées plus loin et dépendent des dimensions exactes des sous-jardinières qui peuvent varier de 2mm.
@@ -23,12 +24,14 @@ Note. Les dimensions données ici sont approximatives. Des précisions sont indi
 - Vis cylindriques pour assembler les planches, dimensions 30 x 3, 16 pièces.  
 
 
+
 Outillage nécessaire
 
 - Une scie à métaux pour débiter la cornière de PVC en glissières.
 - Une râpe à bois ou une lime pour arrondir les découpes des glissières et les ébarber.
 - Une perceuse avec une mèche à bois de 3 mm.
 - Un tournevis cruciforme ou une visseuse.
+
 
 
 Budget prévisible
@@ -38,6 +41,7 @@ Budget prévisible
 - Cornière, une pièce de 1m, environ 4 chf.
 - Vis, environ 5 chf.
 - Moyenne totale, 30 à 35 chf.
+
 
 
 Précautions
@@ -52,6 +56,7 @@ Précautions
 - Comme précisé plus haut, utiliser des vis cylindriques et non pas coniques. Elles ont l'avantage de ne pas faire éclater le bois dans son épaisseur. En outre, le montage est plus rapide. On choisira des vis à tête plate qui pourront facilement se noyer dans le bois tendre.
 
 
+
 Débitage de la cornière de PVC et perçage des glissières
 
 - Pour des plateaux de 150 mm de largeur, on préparera 7 glissières de 143 mm, dont une servira de pièce de rechange éventuelle. 
@@ -60,8 +65,10 @@ Débitage de la cornière de PVC et perçage des glissières
 - Percer deux trous de 3 mm sur une des deux faces de chaque glissière, à 20 mm des extrémités. Voir photo 3.
 
 
+
 Perçage des planches
 
-- Toutes les planches verticales, à savoir les deux latérales et la planche du fond, seront percées de trous de 3 mm aux endroits désignés sur les illustrations. Les trous d'assemblage des planches seront pratiqués à 6 mm du bord et à 30 mm du bord adjacent. Les glissières seront fixées directement sans perçage des planches. On tracera au crayon leur position exacte.
+- Toutes les planches verticales, à savoir les deux latérales et la planche du fond, seront percées de trous de 3 mm aux endroits désignés sur les illustrations. Les trous d'assemblage des planches seront pratiqués à 6 mm du bord et à 30 mm du bord adjacent.
+- Les glissières seront fixées directement sans perçage des planches. On tracera au crayon leur position exacte.
 
 

@@ -1,28 +1,28 @@
 Welcome to the ## Etagere-de-table-a-plateaux-amovibles wiki!
 
-Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.
+Petite étagère à poser sur une table et dont les plateaux sont des bacs sur glissières. Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.
 
 ### Ici, photos ...
 
-1) de l'étagère finie  
-2) d'une sous-jardinière constituant un plateau  
-3) d'une glissière  
-4) d'une planche verticale avec ses glissières  
-5) des vis à utiliser  
-6) de détails d'assemblage  
+1. de l'étagère finie  
+2. d'une sous-jardinière constituant un plateau  
+3. d'une glissière  
+4. d'une planche verticale avec ses glissières  
+5. des vis à utiliser  
+6. de détails d'assemblage  
 
   
 ### Matériel nécessaire pour une étagère (toutes dimensions en mm)
 
 Note. Les dimensions données ici sont approximatives. Des précisions sont indiquées plus loin et dépendent des dimensions exactes des sous-jardinières dont la longueur peut varier de quelques mm selon modèle.
 
-- Trois sous-jardinières en plastique rigide, dimensions au choix: longueur environ 400 ou 600 ou 800, largeur 150 ou 180, pour les plateaux.  
-- Deux planches en bois contreplaqué de peuplier, de bouleau ou de pin (bois tendre), longueur 500, largeur 150/180, épaisseur 12/13, pour les montants latéraux.  
-- Deux planches similaires, longueur environ 400/600/800, largeur 150/180, pour le plateau de base et le plateau supérieur.  
-- Une planche mince, épaisseur 3, soit en bois contreplaqué soit en MDF, pour le fond vertical, hauteur 500, longueur environ 425/625/825. Le MDF mélaminé mono-face offre une bonne réflexion lumineuse dans l'étagère.  
-- Une cornière de plastique PVC, dimensions 1000 x 20 x 20, pour fabriquer les glissières.  
-- Vis cylindriques pour fixer les glissières, dimensions 12 x 3, 12 pièces.  
-- Vis cylindriques pour assembler les planches, dimensions 30 x 3, 16 pièces.  
+1. Trois sous-jardinières en plastique rigide, dimensions au choix: longueur environ 400 ou 600 ou 800, largeur 150 ou 180, pour les plateaux.  
+2. Deux planches en bois contreplaqué de peuplier, de bouleau ou de pin (bois tendre), longueur 500, largeur 150/180, épaisseur 12/13, pour les montants latéraux.  
+3. Deux planches similaires, longueur environ 400/600/800, largeur 150/180, pour le plateau de base et le plateau supérieur.  
+4. Une planche mince, épaisseur 3, soit en bois contreplaqué soit en MDF, pour le fond vertical, hauteur 500, longueur environ 425/625/825. Le MDF mélaminé mono-face offre une bonne réflexion lumineuse dans l'étagère.  
+5. Une cornière de plastique PVC, dimensions 1000 x 20 x 20, pour fabriquer les glissières.  
+6. Vis cylindriques pour fixer les glissières, dimensions 12 x 3, 12 pièces.  
+7. Vis cylindriques pour assembler les planches, dimensions 30 x 3, 16 pièces.  
 
   
 ### Outillage nécessaire
@@ -48,14 +48,14 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
   
 ### Précautions
 
-- D'abord faire son choix des dimensions de sous-jardinières selon la place disponible pour l'étagère sur la table. Le travail de montage est identique dans tous les cas. La longueur 600 est un bon compromis. La largeur 180 est plus pratique pour les rangements et donne une meilleure stabilité à l'étagère. En revanche, pour trois plateaux, il faut compter 7 à 8 chf de plus que pour la largeur 150.
-- Choisir un modèle rigide bien profilé, dans le genre de celui qui est illustré photo 2. Veiller à ce que les glissières 20 x 20 soutiennent les plateaux sans buter sur les profilés.
-- Mesurer très précisément la longueur des sous-jardinières choisies. Par exemple, certaines marques font 600 alors que d'autres font 588.
-- La couleur des sous-jardinières n'importe pas mécaniquement, mais peut jouer un rôle dans la visibilité des objets qui y seront déposés. Pour cela, les blanches sont préférées, mais elles ne sont pas fournies partout. On les trouve habituellement chez Hornbach. Les couleurs standard sont vert, brun et gris-bleu foncé. 
-- Les longueurs des planches contreplaquées seront adaptées à la dimension exacte des sous-jardinières. Prévoir 2 mm supplémentaires pour assurer un minimum de jeu. Ainsi pour des sous-jardinières de 588, les planches horizontales auront 590. Si les sous-jardinières font 600, les planches horizontales auront 602.
-- Pour la planche mince du fond du caisson, il faut tenir compte en outre de l'épaisseur des planches latérales. Ainsi pour la longueur: 590/602 + 12/13 = 602 à 615 selon détails. La hauteur est toujours 500 dans toutes les options.
-- Pour les planches étroites de 150 ou 180, renoncer au fournisseur Jumbo qui refuse d'effectuer des découpes inférieures à 250. COOP et OBI les acceptent. Hornbach à vérifier. Landi n'a pas de département menuiserie. Cette remarque correspond à l'état en janvier 2016.
-- Comme précisé plus haut, utiliser des vis cylindriques et non pas coniques. Elles ont l'avantage de ne pas faire éclater le bois dans son épaisseur. On choisira des vis à tête plate qui pourront facilement se noyer dans le bois tendre.
+1. D'abord faire son choix des dimensions de sous-jardinières selon la place disponible pour l'étagère sur la table. Le travail de montage est identique dans tous les cas. La longueur 600 est un bon compromis. La largeur 180 est plus pratique pour les rangements et donne une meilleure stabilité à l'étagère. En revanche, pour trois plateaux, il faut compter 7 à 8 chf de plus que pour la largeur 150.
+2. Choisir un modèle rigide bien profilé, dans le genre de celui qui est illustré photo 2. Veiller à ce que les glissières 20 x 20 soutiennent les plateaux sans buter sur les profilés.
+3. Mesurer très précisément la longueur des sous-jardinières choisies. Par exemple, certaines marques font 600 alors que d'autres font 588.
+4. La couleur des sous-jardinières n'importe pas mécaniquement, mais peut jouer un rôle dans la visibilité des objets qui y seront déposés. Pour cela, les blanches sont préférées, mais elles ne sont pas fournies partout. On les trouve habituellement chez Hornbach. Les couleurs standard sont vert, brun et gris-bleu foncé. 
+5. Les longueurs des planches contreplaquées seront adaptées à la dimension exacte des sous-jardinières. Prévoir 2 mm supplémentaires pour assurer un minimum de jeu. Ainsi pour des sous-jardinières de 588, les planches horizontales auront 590. Si les sous-jardinières font 600, les planches horizontales auront 602.
+6. Pour la planche mince du fond du caisson, il faut tenir compte en outre de l'épaisseur des planches latérales. Ainsi pour la longueur: 590/602 + 12/13 = 602 à 615 selon détails. La hauteur est toujours 500 dans toutes les options.
+7. Pour les planches étroites de 150 ou 180, renoncer au fournisseur Jumbo qui refuse d'effectuer des découpes inférieures à 250. COOP et OBI les acceptent. Hornbach à vérifier. Landi n'a pas de département menuiserie. Cette remarque correspond à l'état en janvier 2016.
+8. Comme précisé plus haut, utiliser des vis cylindriques et non pas coniques. Elles ont l'avantage de ne pas faire éclater le bois dans son épaisseur. On choisira des vis à tête plate qui pourront facilement se noyer dans le bois tendre.
 
   
 ### Débitage de la cornière de PVC et perçage des glissières
@@ -69,18 +69,18 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
 ### Perçage des planches et montage des glissières
 
 - Toutes les planches verticales, à savoir les deux latérales et la planche du fond, seront percées de trous de 3 mm aux endroits désignés sur les illustrations. Les trous d'assemblage des planches seront pratiqués à 6 mm du bord et à 30 mm du bord adjacent.
-- Les glissières seront fixées directement sans perçage préalable des planches. On tracera au crayon leur position exacte. L'extrémité des glissières est à 7 mm du bord des planches.
+- Les glissières seront fixées directement sans perçage préalable des planches. Tracer au crayon leur position exacte. L'extrémité des glissières est à 7 mm du bord des planches.
 - Fixer chaque glissière à sa position avec deux vis courtes.
 
   
 ### Montage de l'étagère
 
-- Commencer par la planche inférieure et une planche latérale garnie de ses trois glissières. Fixer l'une à l'autre avec deux vis longues selon illustration (photo ...). Veiller à ce que les vis entrent bien droit au milieu de l'épaisseur de la planche.
-- Fixer la deuxième planche latérale avec ses glissières. Tenir l'étagère couchée sur la table de travail.
-- Fixer la planche supérieure entre les planches latérales avec quatre vis longues.
-- Placer la planche mince de fond au dos de l'étagère couchée. S'il s'agit d'une planche de MDF mono-mélaminée, tourner la face blanche à l'intérieur de l'étagère. Vérifier la bonne perpendicularité des planches déjà fixées ensemble.
-- Fixer la planche mince de fond avec huit vis longues. Veiller à ce que les vis entrent bien droit au milieu de l'épaisseur de chaque planche.
-- Redresser l'étagère. Il ne reste plus qu'à poser les sous-jardinières sur les glissières. Si tout a été fait avec précision, il ne doit y avoir qu'un mm de jeu de chaque coté.
+1. Commencer par la planche inférieure et une planche latérale garnie de ses trois glissières. Fixer l'une à l'autre avec deux vis longues selon illustration (photo ...). Veiller à ce que les vis entrent bien droit au milieu de l'épaisseur de la planche.
+2. Fixer la deuxième planche latérale avec ses glissières. Tenir l'étagère couchée sur la table de travail.
+3. Fixer la planche supérieure entre les planches latérales avec quatre vis longues.
+4. Placer la planche mince de fond au dos de l'étagère couchée. S'il s'agit d'une planche de MDF mono-mélaminée, tourner la face blanche à l'intérieur de l'étagère. Vérifier la bonne perpendicularité des planches déjà fixées ensemble.
+5. Fixer la planche mince de fond avec huit vis longues. Veiller à ce que les vis entrent bien droit au milieu de l'épaisseur de chaque planche.
+6. Redresser l'étagère. Il ne reste plus qu'à poser les sous-jardinières sur les glissières. Si tout a été fait avec précision, il ne doit y avoir qu'un mm de jeu de chaque coté.
 
   
 ### Précautions d'usage

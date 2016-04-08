@@ -88,6 +88,14 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
 - Les charges lourdes seront placées de préférence dans le bas de l'étagère. Cela assurera une meilleure stabilité.
 - Les plateaux sont amovibles et peuvent être amenés séparément près de l'endroit où leur contenu est utile, ou sous une lampe. Ce ne sont pas des tiroirs. Les tirer en avant sans les enlever peut faire tout basculer.
 
+
+### Variantes
+
+- Il est possible de réaliser l'étagère avec du bois contreplaqué de 10 mm d'épaisseur. Cependant, avec des vis de 3 mm de diamètre, il faut une très grande précision dans la position et l'orientation des vis.
+- Les plateaux peuvent aussi être réalisés avec du bois contreplaqué, mais alors ils risquent de fléchir, à moins de les munir d'un rebord vissé à l'arrière. La solution des sous-jardinières est apparue plus simple et présente l'avantage des rebords qui retiennent les objets contenus lors des transports.
+- Il a été envisagé de remplacer les glissières de plastique par des rainures, moyennant un redimensionnement des longueurs des planches. Cela nécessite une défonceuse, outil qui n'est pas courant chez tout le monde. En outre, les sous-jardinières auraient alors été maintenues en place par l'extrémité de leurs rebords, donc une largeur de plastique inférieure à 2 mm à chaque bout. Les risques de cassures auraient été trop importants.
+- On peut concevoir des étagères à deux corps, donc en double longueur avec une seule planche verticale centrale. C'est un peu plus compliqué à monter. L'avantage est qu'on peut ménager l'étage supérieur comme un caisson long pour du rangement de profilés longs d'un mètre, par exemple des tubes, des cornières, des listeaux, des tringles à rideaux. Les glissières centrales seront alors fixées en décalant les trous et les vis de 5 mm, ou en remplaçant les vis à bois par des boulons traversants et des écrous.
+
   
 ### Déni de responsabilité
 

@@ -1,4 +1,6 @@
-Welcome to the ## Etagere-de-table-a-plateaux-mobiles wiki!
+Welcome to the ## Etagere-de-table-a-plateaux-amovibles wiki!
+
+Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.
 
 ### Ici, photos ...
 

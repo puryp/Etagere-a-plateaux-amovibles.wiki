@@ -1,6 +1,6 @@
 Welcome to the ## Etagere-de-table-a-plateaux-amovibles wiki!
 
-Petite étagère à poser sur une table et dont les plateaux sont des bacs sur glissières. Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.
+Petite étagère à poser sur une table et dont les plateaux sont des sous-jardinières sur glissières. Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.
 
 ### Ici, photos ...
 

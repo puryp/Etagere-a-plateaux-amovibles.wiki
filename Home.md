@@ -71,6 +71,7 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
 - Toutes les planches verticales, à savoir les deux latérales et la planche du fond, seront percées de trous de 3 mm aux endroits désignés sur les illustrations. Les trous d'assemblage des planches seront pratiqués à 6 mm du bord et à 30 mm du bord adjacent.
 - Les glissières seront fixées directement sans perçage préalable des planches. Tracer au crayon leur position exacte. L'extrémité des glissières est à 7 mm du bord des planches.
 - Fixer chaque glissière à sa position avec deux vis courtes.
+- La disposition des étages prévue ici est la suivante: a) planche de base 12/13 mm, b) quatre espaces de rangement de 105 mm séparés par trois sous-jardinières, c) planche supérieure 12/13 mm, d) espace de rangement supérieur 56/54 mm. Total 500 mm. On peut choisir une autre répartition si l'on préfère.
 
   
 ### Montage de l'étagère

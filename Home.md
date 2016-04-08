@@ -87,6 +87,7 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
 
 - Les charges lourdes seront placées de préférence dans le bas de l'étagère. Cela assurera une meilleure stabilité.
 - Les plateaux sont amovibles et peuvent être amenés séparément près de l'endroit où leur contenu est utile, ou sous une lampe. Ce ne sont pas des tiroirs. Les tirer en avant sans les enlever peut faire tout basculer.
+- Si l'on tient à convertir les plateaux en tiroirs, on peut le faire simplement en fixant un petit listeau au-dessus de chaque glissière. Dans ce cas, il sera prudent de fixer l'étagère à la table de travail pour l'empêcher de basculer en avant.
 
 
 ### Variantes

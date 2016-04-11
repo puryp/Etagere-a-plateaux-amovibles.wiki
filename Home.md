@@ -1,6 +1,6 @@
 Welcome to the ## Etagere-de-table-a-plateaux-amovibles wiki!
 
-Petite étagère à poser sur une table et dont les plateaux sont des sous-jardinières sur glissières. Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.
+Étagère de table dont les plateaux sont des sous-jardinières sur glissières. Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.
 
 ### Ici, photos ...
 
@@ -22,7 +22,7 @@ Note. Les dimensions données ici sont approximatives. Des précisions sont indi
 4. Une planche mince, épaisseur 3, soit en bois contreplaqué soit en MDF, pour le fond vertical, hauteur 500, longueur environ 425/625/825. Le MDF mélaminé mono-face offre une bonne réflexion lumineuse dans l'étagère.  
 5. Une cornière de plastique PVC, dimensions 1000 x 20 x 20, pour fabriquer les glissières.  
 6. Vis cylindriques pour fixer les glissières, dimensions 3 x 12, 12 pièces, tête bombée de préférence.  
-7. Vis cylindriques pour assembler les planches, dimensions 3 x 30, 16 pièces, tête plate.  
+7. Vis cylindriques pour assembler les planches, dimensions 3 x 30, 20 pièces, tête plate.  
 
   
 ### Outillage nécessaire
@@ -68,10 +68,10 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
   
 ### Perçage des planches et montage des glissières
 
-- Toutes les planches verticales, à savoir les deux latérales et la planche du fond, seront percées de trous de 3 mm aux endroits désignés sur les illustrations. Les trous d'assemblage des planches seront pratiqués à 6 mm du bord et à 30 mm du bord adjacent.
+- Toutes les planches verticales, à savoir les deux latérales et la planche du fond, seront percées de trous de 3 mm aux endroits désignés sur les illustrations. Les trous d'assemblage inférieurs des planches seront pratiqués à 6 mm du bord et à 30 mm du bord adjacent, et les trous d'assemblage supérieurs à 61 mm du bord supérieur et à 30 mm du bord adjacent. On ajoutera quatre trous centrés entre les trous des angles dans la planche verticale du fond.
 - Les glissières seront fixées directement sans perçage préalable des planches. Tracer au crayon leur position exacte. L'extrémité des glissières est à 7 mm du bord des planches.
 - Fixer chaque glissière à sa position avec deux vis courtes.
-- La disposition des étages prévue ici est la suivante: a) planche de base 12/13 mm, b) quatre espaces de rangement de 105 mm séparés par trois sous-jardinières, c) planche supérieure 12/13 mm, d) espace de rangement supérieur 56/54 mm. Total 500 mm. On peut choisir une autre répartition si l'on préfère.
+- La disposition des étages prévue ici est la suivante: a) planche de base 12/13 mm, b) quatre espaces de rangement de 105 mm séparés par trois sous-jardinières, c) planche supérieure 12/13 mm, d) espace de rangement supérieur 55 mm. Total 500 mm. On peut choisir une autre répartition si l'on préfère.
 
   
 ### Montage de l'étagère

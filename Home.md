@@ -2,45 +2,55 @@ Welcome to the ## Etagere-de-table-a-plateaux-amovibles wiki!
 
 Étagère de table dont les plateaux sont des sous-jardinières sur glissières. Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.
 
-### Ici, photos ...
+### Voici des photos pour illustrer le sujet
 
-... de l'étagère finie 
+- L'étagère finie 
 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="500"> 
 
-... d'une sous-jardinière constituant un plateau 
+- L'étagère montée sans ses sous-jardinières installées 
  
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/02-Etagere-montee.jpg" width="500"> 
  
-... d'une glissière  
+- Quelques outils indispensables
+  
  <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/03-Quelques-outils.jpg" width="500"> 
 
-... d'une planche verticale avec ses glissières
+- Perceuse à colonne (seule la perceuse est indispensable, mais la colonne est bien utile)
  
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/04-Perceuse-a-colonne.jpg" width="500"> 
   
-... des vis à utiliser  
+- Découpage des glissières  
  
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/05-Decoupage-de-glissiere.jpg" width="500"> 
 
-... de détails d'assemblag
+- Rabotage des glissières
    
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/06-Rabotage-de-glissiere.jpg" width="500"> 
 
+- Perçage des trous de fixation des glissières
+
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/07-Percement-de-glissiere.jpg" width="500"> 
  
+- Une glissière finie et le rabot
+
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/08-Glissiere-finie-et-rabot.jpg" width="500"> 
  
+- Positionnement des trous dans les planches latérales
+
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/09-Positionnement-des-trous.jpg" width="500"> 
+
+- Positionnement des trous dans le panneau arrière
 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Trous-du-panneau-arriere.jpg" width="500"> 
 
+- Placement des glissières sur une planche latérale
+
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/11-Placement-des-glissieres.jpg" width="500"> 
 
+- Assemblage d'une planche latérale avec la planche de base
+
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/12-Assemblage-des-planches.jpg" width="500"> 
-
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/13-Vissage.jpg" width="500"> 
-
 
   
 ### Matériel nécessaire pour une étagère (toutes dimensions en mm)

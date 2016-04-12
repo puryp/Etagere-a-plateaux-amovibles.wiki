@@ -14,7 +14,7 @@ Welcome to the ## Etagere-de-table-a-plateaux-amovibles wiki!
   
 ### Matériel nécessaire pour une étagère (toutes dimensions en mm)
 
-Note. Les dimensions données ici sont approximatives. Des précisions sont indiquées plus loin et dépendent des dimensions exactes des sous-jardinières dont la longueur peut varier de quelques mm selon modèle.
+Note. Les dimensions données dans ce paragraphe sont approximatives. Des précisions sont indiquées plus loin et dépendent des dimensions exactes des sous-jardinières dont la longueur peut varier de quelques mm selon modèle.
 
 1. Trois sous-jardinières en plastique rigide, dimensions au choix: longueur environ 400 ou 600 ou 800, largeur 150 ou 180, pour les plateaux.  
 2. Deux planches en bois contreplaqué de peuplier, de bouleau ou de pin (bois tendre), longueur 500, largeur 150/180, épaisseur 12/13, pour les montants latéraux.  

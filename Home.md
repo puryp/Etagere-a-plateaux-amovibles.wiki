@@ -6,7 +6,7 @@ Welcome to the ## Etagere-de-table-a-plateaux-amovibles wiki!
 
 1. de l'étagère finie 
  
-<img src="https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/FabLamp/fablamp_01.png" width="600"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/1--Etagere-finie.jpg" width="600"> 
 
 2. d'une sous-jardinière constituant un plateau  
 3. d'une glissière  

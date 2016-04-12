@@ -1,6 +1,9 @@
 Welcome to the ## Etagere-de-table-a-plateaux-amovibles wiki!
 
-Étagère de table dont les plateaux sont des sous-jardinières sur glissières. Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.
+Étagère de table dont les plateaux sont des sous-jardinières sur glissières. Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.  
+
+La fabrication de cette étagère est assez simple avec du matériel disponible dans les commerces de bricolage et jardineries et à l'aide d'outils courants. Une précision millimétrée est requise.  
+
 
 ### Voici des photos pour illustrer le sujet
 

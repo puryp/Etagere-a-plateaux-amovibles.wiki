@@ -4,30 +4,29 @@ Welcome to the ## Etagere-de-table-a-plateaux-amovibles wiki!
 
 ### Ici, photos ...
 
-1. de l'étagère finie 
+... de l'étagère finie 
 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="500"> 
 
-2. d'une sous-jardinière constituant un plateau 
+... d'une sous-jardinière constituant un plateau 
  
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/02-Etagere-montee.jpg" width="500"> 
  
-3. d'une glissière  
+... d'une glissière  
  <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/03-Quelques-outils.jpg" width="500"> 
 
-4. d'une planche verticale avec ses glissières
+... d'une planche verticale avec ses glissières
  
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/04-Perceuse-a-colonne.jpg" width="500"> 
   
-5. des vis à utiliser  
+... des vis à utiliser  
  
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/05-Decoupage-de-glissiere.jpg" width="500"> 
 
-6. de détails d'assemblag
+... de détails d'assemblag
    
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/06-Rabotage-de-glissiere.jpg" width="500"> 
 
- 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/07-Percement-de-glissiere.jpg" width="500"> 
  
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/08-Glissiere-finie-et-rabot.jpg" width="500"> 

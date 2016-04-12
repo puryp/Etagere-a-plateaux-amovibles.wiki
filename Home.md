@@ -7,54 +7,42 @@ La fabrication de cette étagère est assez simple avec du matériel disponible 
 
 ### Voici des photos pour illustrer le sujet
 
-- L'étagère finie 
 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="500"> 
+- Fig. 1 - L'étagère finie 
 
-- L'étagère montée sans ses sous-jardinières installées 
- 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/02-Etagere-montee.jpg" width="500"> 
+- Fig. 2 - L'étagère montée sans ses sous-jardinières installées 
  
-- Quelques outils indispensables
-  
  <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/03-Quelques-outils.jpg" width="500"> 
-
-- Perceuse à colonne (seule la perceuse est indispensable, mais la colonne est bien utile)
- 
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/04-Perceuse-a-colonne.jpg" width="500"> 
+- Fig. 3 - Quelques outils indispensables
   
-- Découpage des glissières  
- 
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/05-Decoupage-de-glissiere.jpg" width="500"> 
-
-- Rabotage des glissières
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/04-Perceuse-a-colonne.jpg" width="500"> 
+- Fig. 4 - Perceuse à colonne (seule la perceuse est indispensable, mais la colonne est bien utile)
    
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/05-Decoupage-de-glissiere.jpg" width="500"> 
+- Fig. 5 - Découpage des glissières  
+ 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/06-Rabotage-de-glissiere.jpg" width="500"> 
-
-- Perçage des trous de fixation des glissières
-
+- Fig. 6 - Rabotage des glissières
+   
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/07-Percement-de-glissiere.jpg" width="500"> 
+- Fig. 7 - Perçage des trous de fixation des glissières
  
-- Une glissière finie et le rabot
-
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/08-Glissiere-finie-et-rabot.jpg" width="500"> 
+- Fig. 8 - Une glissière finie et le rabot
  
-- Positionnement des trous dans les planches latérales ( ! photo erronée, sera remplacée )
-
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/09-Positionnement-des-trous.jpg" width="500"> 
-
-- Positionnement des trous dans le panneau arrière ( ! photo erronée, sera remplacée )
+- Fig. 9 - Positionnement des trous dans les planches latérales ( ! photo erronée, sera remplacée )
 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Trous-du-panneau-arriere.jpg" width="500"> 
-
-- Placement des glissières sur une planche latérale ( ! photo erronée, sera remplacée )
+- Fig. 10 - Positionnement des trous dans le panneau arrière ( ! photo erronée, sera remplacée )
 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/11-Placement-des-glissieres.jpg" width="500"> 
-
-- Assemblage d'une planche latérale avec la planche de base ( ! photo erronée, sera remplacée )
+- Fig. 11 - Placement des glissières sur une planche latérale ( ! photo erronée, sera remplacée )
 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/12-Assemblage-des-planches.jpg" width="500"> 
-  
+- Fig. 12 - Assemblage d'une planche latérale avec la planche de base ( ! photo erronée, sera remplacée )
 
   
 ### Matériel nécessaire pour une étagère (toutes dimensions en mm)
@@ -80,7 +68,7 @@ Note. Les dimensions données dans ce paragraphe sont approximatives. Des préci
 - Un crayon.
 
   
-### Budget prévisible
+### Budget prévisible, prix en chf (francs suisses)
 
 Le budget est évalué sur la base des commerces de bricolage et jardineries en Suisse. Ceux qui ont été nos fournisseurs sont OBI, COOP, Jumbo, Hornbach, Landi. Il en existe d'autres que nous n'avons pas visités, comme Miauton, Comptoir du Bois et diverses Jardineries.
 
@@ -94,12 +82,12 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
 ### Précautions
 
 1. D'abord faire son choix des dimensions de sous-jardinières selon la place disponible pour l'étagère sur la table. Le travail de montage est identique dans tous les cas. La longueur 600 est un bon compromis. La largeur 180 est plus pratique pour les rangements et donne une meilleure stabilité à l'étagère. En revanche, pour trois plateaux, il faut compter 7 à 8 chf de plus que pour la largeur 150.
-2. Choisir un modèle rigide bien profilé, dans le genre de celui qui est illustré photo 2. Veiller à ce que les glissières 20 x 20 soutiennent les plateaux sans buter sur les profilés.
+2. Choisir un modèle rigide bien profilé, dans le genre de celui qui est illustré. Veiller à ce que les glissières 20 x 20 soutiennent les plateaux sans buter sur les profilés.
 3. Mesurer très précisément la longueur des sous-jardinières choisies. Par exemple, pour un modèle vendu "60 cm", certaines marques font 600 mm alors que d'autres font 590 ou 588 mm.
 4. La couleur des sous-jardinières n'importe pas mécaniquement, mais peut jouer un rôle dans la visibilité des objets qui y seront déposés. Pour cela, les blanches sont préférées, mais elles ne sont pas fournies partout. On les trouve chez Hornbach. Les couleurs standard habituelles sont vert, brun et gris-bleu foncé. 
 5. Les longueurs des planches contreplaquées seront adaptées à la dimension exacte des sous-jardinières. Prévoir 2 mm supplémentaires pour assurer un minimum de jeu. Ainsi pour des sous-jardinières de 588, les planches horizontales auront 590. Si les sous-jardinières font 590 ou 600, les planches horizontales auront 592 ou 602. Il est prudent de vérifier auprès du débiteur de planches que les découpes puissent être faites à la précision millimétrée.
 6. Pour la planche mince du fond du caisson, il faut tenir compte en outre de l'épaisseur des planches latérales. Ainsi pour la longueur on a: 590/592/602 + 12/13 = 602 à 615 selon détails. La hauteur est toujours 500 dans toutes les options.
-7. Pour les planches étroites de 150 ou 180, renoncer au fournisseur Jumbo qui refuse d'effectuer des découpes inférieures à 250. COOP et OBI les acceptent. Hornbach est à vérifier. Landi n'a pas de département menuiserie. Cette remarque correspond à l'état en janvier 2016.
+7. Pour les planches étroites de 150 ou 180, renoncer au commerce Jumbo qui refuse d'effectuer des découpes inférieures à 250. COOP et OBI les acceptent. Hornbach est à vérifier. Landi n'a pas de département menuiserie. Cette remarque correspond à l'état en janvier 2016.
 8. Comme précisé plus haut, utiliser des vis cylindriques et non pas coniques. Elles ont l'avantage de ne pas faire éclater le bois dans son épaisseur. On choisira des vis de 30 mm à tête plate qui pourront facilement se noyer dans le bois tendre. Pour les vis de 12 mm, qui serviront à fixer les glissières, il est préférable de choisir des vis à tête bombée. Elles éviteront de devoir fraiser les trous des glissières.
 
   
@@ -108,22 +96,22 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
 - Pour des plateaux de 150 mm de largeur, découper 6 glissières de 136 mm. 
 - Pour des plateaux de 180 mm de largeur, découper 6 glissières de 166 mm.
 - On peut faire ces découpes à la scie à métaux ou à la pince à couper. Nettoyer les effilochures et les aspérités avec la râpe, la lime ou du papier de verre.
-- Percer deux trous de 3 mm sur une des deux faces de chaque glissière, à 20 mm des extrémités. Au besoin, selon les vis, fraiser les trous. Voir photo 3.
+- Percer deux trous de 3 mm sur une des deux faces de chaque glissière, à 20 mm des extrémités. Au besoin, selon les vis, fraiser les trous.
 
   
 ### Perçage des planches et montage des glissières
 
 - Toutes les planches verticales, à savoir les deux latérales et la planche du fond, seront percées de trous de 3 mm aux endroits désignés sur les illustrations. Les trous d'assemblage inférieurs des planches seront pratiqués à 6 mm du bord et à 30 mm du bord adjacent, et les trous d'assemblage supérieurs à 61 mm du bord supérieur et à 30 mm du bord adjacent. On ajoutera quatre trous centrés entre les trous des angles dans la planche verticale du fond.
+- La disposition des étages prévue ici est la suivante: a) planche de base 12/13 mm, b) quatre espaces de rangement de 105 mm séparés par trois sous-jardinières, c) planche supérieure 12/13 mm, d) espace de rangement supérieur 55 mm. Total 500 mm. Les traits de crayons marquant la position inférieure des glissières sont donc à 117, 222 et 327 mm. On peut choisir une autre répartition si l'on préfère.
 - Les glissières seront fixées directement sans perçage préalable des planches. Tracer au crayon leur position exacte. L'extrémité des glissières est à 7 mm du bord des planches.
 - Fixer chaque glissière à sa position avec deux vis courtes.
-- La disposition des étages prévue ici est la suivante: a) planche de base 12/13 mm, b) quatre espaces de rangement de 105 mm séparés par trois sous-jardinières, c) planche supérieure 12/13 mm, d) espace de rangement supérieur 55 mm. Total 500 mm. On peut choisir une autre répartition si l'on préfère.
 
   
 ### Montage de l'étagère
 
-1. Commencer par la planche inférieure et une planche latérale garnie de ses trois glissières. Fixer l'une à l'autre avec deux vis longues selon illustration (photo ...). Veiller à ce que les vis entrent bien droit au milieu de l'épaisseur de la planche.
+1. Commencer par la planche inférieure et une planche latérale garnie de ses trois glissières. Fixer l'une à l'autre avec deux vis longues selon illustration. Veiller à ce que les vis entrent bien droit au milieu de l'épaisseur de la planche.
 2. Fixer la deuxième planche latérale avec ses glissières. Tenir l'étagère couchée sur la table de travail.
-3. Fixer la planche supérieure entre les planches latérales avec quatre vis longues.
+3. Fixer la planche supérieure entre les planches latérales avec quatre vis longues. S'assurer que les vis soient centrées dans l'épaisseur de la planche supérieure.
 4. Placer la planche mince de fond au dos de l'étagère couchée. S'il s'agit d'une planche de MDF mono-mélaminée, tourner la face blanche à l'intérieur de l'étagère. Vérifier la bonne perpendicularité des planches déjà fixées ensemble.
 5. Fixer la planche mince de fond avec huit vis longues. Veiller à ce que les vis entrent bien droit au milieu de l'épaisseur de chaque planche.
 6. Redresser l'étagère. Il ne reste plus qu'à poser les sous-jardinières sur les glissières. Si tout a été fait avec précision, il ne doit y avoir qu'un mm de jeu de chaque coté.
@@ -132,7 +120,7 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
 ### Précautions d'usage
 
 - Les charges lourdes seront placées de préférence dans le bas de l'étagère. Cela assurera une meilleure stabilité.
-- Les plateaux sont amovibles et peuvent être amenés séparément près de l'endroit où leur contenu est utile, ou sous une lampe. Ce ne sont pas des tiroirs. Les tirer en avant sans les enlever peut faire tout basculer.
+- Les plateaux sont amovibles et peuvent être sortis et amenés séparément près de l'endroit où leur contenu est utile, ou sous une lampe. Ce ne sont pas des tiroirs. Les tirer en avant sans les enlever peut faire tout basculer.
 - Si l'on tient à convertir les plateaux en tiroirs, on peut le faire simplement en fixant un petit listeau au-dessus de chaque glissière. Dans ce cas, il sera prudent de fixer l'étagère à la table de travail pour l'empêcher de basculer en avant.
 
 

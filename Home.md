@@ -36,21 +36,22 @@ Welcome to the ## Etagere-de-table-a-plateaux-amovibles wiki!
 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/08-Glissiere-finie-et-rabot.jpg" width="500"> 
  
-- Positionnement des trous dans les planches latérales
+- Positionnement des trous dans les planches latérales ( ! photo erronée, sera remplacée )
 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/09-Positionnement-des-trous.jpg" width="500"> 
 
-- Positionnement des trous dans le panneau arrière
+- Positionnement des trous dans le panneau arrière ( ! photo erronée, sera remplacée )
 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Trous-du-panneau-arriere.jpg" width="500"> 
 
-- Placement des glissières sur une planche latérale
+- Placement des glissières sur une planche latérale ( ! photo erronée, sera remplacée )
 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/11-Placement-des-glissieres.jpg" width="500"> 
 
-- Assemblage d'une planche latérale avec la planche de base
+- Assemblage d'une planche latérale avec la planche de base ( ! photo erronée, sera remplacée )
 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/12-Assemblage-des-planches.jpg" width="500"> 
+  
 
   
 ### Matériel nécessaire pour une étagère (toutes dimensions en mm)

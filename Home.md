@@ -5,14 +5,27 @@ Welcome to the ## Etagere-de-table-a-plateaux-amovibles wiki!
 ### Ici, photos ...
 
 1. de l'étagère finie 
- 
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="400"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="500"> 
 
 2. d'une sous-jardinière constituant un plateau  
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="500"> 
+ 
 3. d'une glissière  
-4. d'une planche verticale avec ses glissières  
+ <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="500"> 
+
+4. d'une planche verticale avec ses glissières
+ 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="500"> 
+  
 5. des vis à utiliser  
-6. de détails d'assemblage  
+ 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="500"> 
+
+6. de détails d'assemblage   
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="500"> 
+
+ 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="500"> 
 
   
 ### Matériel nécessaire pour une étagère (toutes dimensions en mm)

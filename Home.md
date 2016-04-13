@@ -1,4 +1,4 @@
-#**** Étagère de table à plateaux amovibles
+# Étagère de table à plateaux amovibles
 
 Étagère de table dont les plateaux sont des sous-jardinières sur glissières. Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.  
 

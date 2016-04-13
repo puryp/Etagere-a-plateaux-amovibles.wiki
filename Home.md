@@ -1,4 +1,4 @@
-Welcome to the ## Etagere-de-table-a-plateaux-amovibles wiki!
+## Étagère de table à plateaux amovibles
 
 Étagère de table dont les plateaux sont des sous-jardinières sur glissières. Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.  
 
@@ -62,9 +62,7 @@ La fabrication de cette étagère est assez simple avec du matériel disponible 
 
 ***
    
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-haut.jpg" width="500">  
- 
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-bas.jpg" width="500"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-haut.jpg" width="500">  <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-bas.jpg" width="500"> 
 
 - Fig. 11 - Positionnement des trous et des vis dans le panneau arrière  
 

@@ -9,16 +9,14 @@ La fabrication de cette étagère est assez simple avec du matériel disponible 
 
 
 <div>
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="400">
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/02-Etagere-montee.jpg" width="400"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="400"><img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/02-Etagere-montee.jpg" width="400"> 
 </div>
 - Fig. 1 - L'étagère finie, avec et sans ses sous-jardinières installées    
 
 ***
  
 <div>
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/02-Sous-jardiniere-profil&longueur.jpg" width="400">
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/02-Sous-jardiniere-profil&dimensions.jpg" width="420"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/02-Sous-jardiniere-profil&longueur.jpg" width="400"><img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/02-Sous-jardiniere-profil&dimensions.jpg" width="420"> 
 </div>
 - Fig. 2 - Sous-jardinière - profils et dimensions  
 
@@ -52,9 +50,9 @@ La fabrication de cette étagère est assez simple avec du matériel disponible 
 ***
    
 <div>
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-haut.jpg" width="300"><img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-bas.jpg" width="350"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-haut.jpg" width="350"><img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-bas.jpg" width="300"> 
 </div>
-- Fig. 11 - Emplacement des trous et des vis dans le panneau arrière  
+- Fig. 11 - Emplacement des trous et des vis dans le panneau arrière, haut et bas  
 
 ***
    

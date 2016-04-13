@@ -27,38 +27,38 @@ La fabrication de cette étagère est assez simple avec du matériel disponible 
 ***
    
  <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/03-Quelques-outils.jpg" width="400"> 
-- Fig. 3 - Quelques outils indispensables  
+- Fig. 4 - Quelques outils indispensables  
 
 ***
 
    
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/04-Perceuse-a-colonne.jpg" width="300"> 
-- Fig. 4 - Perceuse à colonne (la perceuse est indispensable, la colonne est bien utile)  
+- Fig. 5 - Perceuse à colonne (la perceuse est indispensable, la colonne et le guide sont bien utiles)  
 
 ***
     
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/05-Decoupage-de-glissiere.jpg" width="400"> 
-- Fig. 5 - Découpage des glissières  
+- Fig. 6 - Découpage des glissières  
 
 ***
    
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/06-Rabotage-de-glissiere.jpg" width="300"> 
-- Fig. 6 - Rabotage des glissières  
+- Fig. 7 - Rabotage des glissières  
 
 ***
     
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/07-Percement-de-glissiere.jpg" width="300"> 
-- Fig. 7 - Perçage des trous de fixation des glissières  
+- Fig. 8 - Perçage des trous de fixation des glissières  
 
 ***
    
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/08-Glissiere-finie.jpg" width="400"> 
-- Fig. 8 - Une glissière finie  
+- Fig. 9 - Une glissière finie  
 
 ***
    
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/09-Placement-des-vis-planche-laterale.jpg" width="500"> 
-- Fig. 9 - Positionnement des trous et des vis dans les planches latérales 
+- Fig. 10 - Positionnement des trous et des vis dans les planches latérales 
 
 ***
    
@@ -66,17 +66,22 @@ La fabrication de cette étagère est assez simple avec du matériel disponible 
  
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-bas.jpg" width="500"> 
 
-- Fig. 10 - Positionnement des trous et des vis dans le panneau arrière  
+- Fig. 11 - Positionnement des trous et des vis dans le panneau arrière  
 
 ***
    
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/11-Placement-des-glissieres.jpg" width="500"> 
-- Fig. 11 - Emplacement des glissières sur une planche latérale ( ! photo erronée, sera remplacée )  
+- Fig. 12 - Emplacement des glissières sur une planche latérale  
 
 ***
       
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/12-Assemblage-des-planches.jpg" width="500"> 
-- Fig. 12 - Assemblage d'une planche latérale avec la planche supérieure 
+- Fig. 13 - Assemblage d'une planche latérale avec la planche supérieure 
+
+***
+        
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/14-Etagere-de-table.jpg" width="500"> 
+- Fig. 14 - Étagère de table avec son contenu 
 
 ***
    

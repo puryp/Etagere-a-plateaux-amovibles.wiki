@@ -7,6 +7,7 @@ La fabrication de cette étagère est assez simple avec du matériel disponible 
 
 ### Illustrations
 
+Note. Les illustrations ne correspondent pas toujours en dimensions à la description qui fait suite. Par exemple les photos montrent une étagère faite avec des planches de 10 mm d'épaisseur alors que la description préconise d'utiliser du bois de 12 ou 13 mm. Dans tous les cas de différence, on aura intérêt à suivre les indications du texte.
 
 <div>
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="320">
@@ -166,7 +167,7 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
 ### Déni de responsabilité
 
 - L'auteur propose l'objet décrit sous la seule responsabilité du fabricant et des usagers.
-- Fait le 08/04/2016 au FabLab de Renens.
+- Fait le 13/04/2016 au FabLab de Renens.
 - Auteur: Pierre Pury
 
 

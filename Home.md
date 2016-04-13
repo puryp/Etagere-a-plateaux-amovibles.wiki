@@ -47,7 +47,7 @@ Note. Les illustrations ne correspondent pas toujours en dimensions à la descri
 
 ***
    
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/09-Placement-des-vis-planche-laterale.jpg" width="500"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/09-Placement-des-vis-planche-laterale.jpg" width="600"> 
 - Fig. 6 - Emplacement des trous et des vis dans les planches latérales 
 
 ***
@@ -60,17 +60,17 @@ Note. Les illustrations ne correspondent pas toujours en dimensions à la descri
 
 ***
    
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/11-Placement-des-glissieres.jpg" width="500"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/11-Placement-des-glissieres.jpg" width="600"> 
 - Fig. 8 - Emplacement des glissières sur une planche latérale  
 
 ***
       
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/12-Assemblage-des-planches.jpg" width="500"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/12-Assemblage-des-planches.jpg" width="600"> 
 - Fig. 9 - Assemblage d'une planche latérale avec la planche supérieure 
 
 ***
         
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/14-Etagere-de-table.jpg" width="500"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/14-Etagere-de-table.jpg" width="600"> 
 - Fig. 10 - Étagère de table avec son contenu 
 
 ***

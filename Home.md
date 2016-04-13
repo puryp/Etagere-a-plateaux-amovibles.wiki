@@ -33,7 +33,7 @@ La fabrication de cette étagère est assez simple avec du matériel disponible 
 ***
     
 <div>
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/05-Decoupage-de-glissiere.jpg" width="300">
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/05-Decoupage-de-glissiere.jpg" width="200">
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/06-Rabotage-de-glissiere.jpg" width="250">
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/07-Percement-de-glissiere.jpg" width="250">
 </div>
@@ -52,7 +52,7 @@ La fabrication de cette étagère est assez simple avec du matériel disponible 
 ***
    
 <div>
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-haut.jpg" width="400"><img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-bas.jpg" width="400"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-haut.jpg" width="300"><img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/10-Panneau-arriere-bas.jpg" width="350"> 
 </div>
 - Fig. 11 - Emplacement des trous et des vis dans le panneau arrière  
 

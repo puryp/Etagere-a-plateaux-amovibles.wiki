@@ -11,38 +11,41 @@ La fabrication de cette étagère est assez simple avec du matériel disponible 
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="500"> 
 - Fig. 1 - L'étagère finie  
    
+***
+
    
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/02-Etagere-montee.jpg" width="500"> 
-   Fig. 2 - L'étagère montée sans ses sous-jardinières installées  
-   
+- Fig. 2 - L'étagère montée sans ses sous-jardinières installées    
+***
+ 
    
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/02-Sous-jardiniere-profil&dimensions.jpg" width="400"> 
-   Fig. 3 - Sous-jardinière - profils et dimensions 
-   
+- Fig. 3 - Sous-jardinière - profils et dimensions 
+***   
    
  <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/03-Quelques-outils.jpg" width="400"> 
 - Fig. 3 - Quelques outils indispensables  
+***   
    
-   
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/04-Perceuse-a-colonne.jpg" width="400"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/04-Perceuse-a-colonne.jpg" width="300"> 
 - Fig. 4 - Perceuse à colonne (seule la perceuse est indispensable, mais la colonne est bien utile)  
-   
+***   
     
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/05-Decoupage-de-glissiere.jpg" width="400"> 
 - Fig. 5 - Découpage des glissières  
    
    
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/06-Rabotage-de-glissiere.jpg" width="400"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/06-Rabotage-de-glissiere.jpg" width="300"> 
 - Fig. 6 - Rabotage des glissières  
-   
+***   
     
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/07-Percement-de-glissiere.jpg" width="400"> 
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/07-Percement-de-glissiere.jpg" width="300"> 
 - Fig. 7 - Perçage des trous de fixation des glissières  
+***   
    
-   
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/08-Glissiere-finie-et-rabot.jpg" width="400"> 
-- Fig. 8 - Une glissière finie et le rabot  
-   
+<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/08-Glissiere-finie.jpg" width="400"> 
+- Fig. 8 - Une glissière finie  
+***   
    
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/09-Positionnement-des-trous.jpg" width="500"> 
 - Fig. 9 - Positionnement des trous dans les planches latérales ( ! photo erronée, sera remplacée )  

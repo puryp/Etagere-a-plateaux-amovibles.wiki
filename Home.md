@@ -134,7 +134,7 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
 ### Perçage des planches et montage des glissières
 
 - Les planches latérales seront percées de trous de 3 mm aux endroits désignés sur les illustrations. Les trous d'assemblage inférieurs seront pratiqués à 6 mm du bord et à 25 mm du bord adjacent, et les trous d'assemblage supérieurs à 61 mm du bord supérieur et à 25 mm du bord adjacent. 
-- La planche mince du fond vertical sera percées de trous de 3 mm aux quatre angles, à savoir à 6 mm des bords latéraux et de la base, et à 40 mm du bord adjacent. Pour le sommet, percer à 61 mm du bord supérieur et à 40 mm du bord adjacent. On ajoutera quatre trous centrés entre les trous des angles.
+- La planche mince du fond vertical sera percée de deux trous de 3 mm aux quatre angles, à savoir à 6 mm des bords latéraux et de la base, et à 40 mm du bord adjacent. Pour le sommet, percer à 61 mm du bord supérieur et à 40 mm du bord adjacent. On ajoutera quatre trous centrés entre les trous des angles.
 - La disposition des étages prévue ici est la suivante: a) planche de base 12/13 mm, b) quatre espaces de rangement de 105 mm séparés par trois sous-jardinières, c) planche supérieure 12/13 mm, d) espace de rangement supérieur 55 mm. Total 500 mm. Les traits de crayons marquant la position inférieure des glissières sont donc à 117, 222 et 327 mm. On peut choisir une autre répartition si l'on préfère.
 - Les glissières seront fixées directement sans perçage préalable des planches. Tracer au crayon leur position exacte. L'extrémité des glissières est à 7 mm du bord des planches. Les illustrations montrent des glissières inutilement trop longues.
 - Fixer chaque glissière à sa position avec deux vis courtes.

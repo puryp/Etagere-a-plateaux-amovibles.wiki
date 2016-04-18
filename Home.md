@@ -104,7 +104,7 @@ Note. Les dimensions données dans ce paragraphe sont approximatives. Des préci
 
 Le budget est évalué sur la base des commerces de bricolage et jardineries en Suisse. Ceux qui ont été nos fournisseurs sont OBI, COOP, Jumbo, Hornbach, Landi. Il en existe d'autres que nous n'avons pas visités, comme Miauton, Comptoir du Bois et diverses Jardineries.
 
-- Sous-jardinières, entre 6 et 20 chf, selon modèle et fournisseur. Il y a de grandes différences de prix. Les modèles de largeur 180 coûtent deux fois plus que ceux de largeur 150. Certains fournisseurs - OBI, Landi, Hornbach - sont souvent moins chers que d'autres - COOP, Jumbo - surtout dans la largeur 150.
+- Sous-jardinières, entre 6 et 20 chf, selon modèle et fournisseur. Il y a de grandes différences de prix. Les modèles de largeur 180 coûtent deux fois plus que ceux de largeur 150. Certains fournisseurs - OBI, Landi, Hornbach - sont souvent moins chers que d'autres - COOP, Jumbo - dans la largeur 150.
 - Planches coupées par le fournisseur, entre 8 et 18 chf, selon dimensions.
 - Cornière 20 x 20, une pièce de 1000 mm, rayon quincaillerie, environ 4 chf.
 - Vis, environ 5 chf.
@@ -119,7 +119,7 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
 4. La couleur des sous-jardinières n'importe pas mécaniquement, mais peut jouer un rôle dans la visibilité des objets qui y seront déposés. Pour cela, les blanches sont préférées, mais elles ne sont pas fournies partout. On les trouve chez Hornbach. Les couleurs standard habituelles sont vert, brun et gris-bleu foncé. 
 5. Les longueurs des planches contreplaquées seront adaptées à la dimension exacte des sous-jardinières. Prévoir 2 mm supplémentaires pour assurer un minimum de jeu. Ainsi pour des sous-jardinières de 588, les planches horizontales auront 590. Si les sous-jardinières font 586, 590 ou 600, les planches horizontales auront 588. 592 ou 602. Il est prudent de vérifier auprès du débiteur de planches que les découpes puissent être faites à la précision millimétrée.
 6. Pour la planche mince du fond du caisson, il faut tenir compte en outre de l'épaisseur des planches latérales. Ainsi pour la longueur on a: 588/590/592/602 + 12/13 = 600 à 615 selon détails. La hauteur est toujours 500 dans toutes les options.
-7. Pour les planches étroites de 150 ou 180, renoncer au commerce Jumbo qui refuse d'effectuer des découpes inférieures à 250. COOP et OBI les acceptent. Hornbach est à vérifier. Landi n'a pas de département menuiserie. Cette remarque correspond à l'état en janvier 2016.
+7. Pour les planches étroites de 150 ou 180, renoncer au commerce Jumbo qui refuse d'effectuer des découpes inférieures à 230. COOP et OBI les acceptent. Hornbach est à vérifier. Landi n'a pas de département menuiserie. Cette remarque correspond à l'état en mars 2016.
 8. Comme précisé plus haut, utiliser des vis cylindriques et non pas coniques. Elles ont l'avantage de ne pas faire éclater le bois dans son épaisseur. On choisira des vis de 30 mm à tête plate qui pourront facilement se noyer dans le bois tendre. Pour les vis de 12 mm, qui serviront à fixer les glissières, il est préférable de choisir des vis à tête bombée. Elles éviteront de devoir fraiser les trous des glissières.
 
   
@@ -168,7 +168,7 @@ Le budget est évalué sur la base des commerces de bricolage et jardineries en 
 ### Déni de responsabilité
 
 - L'auteur propose l'objet décrit sous la seule responsabilité du fabricant et des usagers.
-- Fait le 13/04/2016 au FabLab de Renens.
+- Fait le 18/04/2016 au FabLab de Renens.
 - Auteur: Pierre Pury
 
 

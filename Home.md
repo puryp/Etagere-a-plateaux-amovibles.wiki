@@ -1,4 +1,4 @@
-# Étagère de table de style usuel
+# Étagère de table standard
 
 Étagère de table dont les plateaux sont des sous-jardinières sur glissières. Pour ranger de menus objets utiles sur la table de travail, par exemple boîtes de quincaillerie, attirail d'électronique, outillage, petit matériel de bureau, etc.  
 
@@ -10,7 +10,7 @@ La fabrication de cette étagère est assez simple avec du matériel disponible 
 Note. Les illustrations ne correspondent pas toujours en dimensions à la description qui fait suite. Par exemple les photos montrent une étagère faite avec des planches de 10 mm d'épaisseur alors que la description préconise d'utiliser du bois de 12 ou 13 mm. Dans tous les cas de différence, on aura intérêt à suivre les indications du texte.
 
 <div>
-<img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/01-Etagere-finie.jpg" width="320">
+<img src="./blob/master/01-Etagere-finie.jpg" width="320">
 <img src="https://github.com/puryp/Etagere-de-table-a-plateaux-amovibles/blob/master/02-Etagere-montee.jpg" width="360"> 
 </div>
 - Fig. 1 - L'étagère finie, avec et sans ses sous-jardinières installées    
